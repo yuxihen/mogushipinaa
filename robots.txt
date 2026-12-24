@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yuxihen.github.io/mogushipinaa/sitemap.xml
